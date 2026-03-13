@@ -1,18 +1,18 @@
-# 🛍️ Customer Segmentation using K-Means Clustering
+# Customer Segmentation using K-Means Clustering
 
 An unsupervised machine learning project that segments mall customers into distinct groups based on their **spending behaviour and purchase patterns**.
 
-## 📌 Overview
+## Overview
 
 This project applies **K-Means clustering** to discover natural groupings in the data. The objective is to identify segments such as "high spenders" vs "budget-conscious" customers, which can drive targeted marketing strategies.
 
-## 🗂️ Dataset
+## Dataset
 
 - **Source:** Mall Customers dataset (`Mall_Customers.csv`)
 - **Features:** CustomerID, Gender, Age, Annual Income, Spending Score
 - **Target:** None - unsupervised segmentation
 
-## 🔍 What This Project Covers
+## What This Project Covers
 
 - Loading and exploring customer data
 - Statistical analysis with `.describe()`
@@ -22,7 +22,7 @@ This project applies **K-Means clustering** to discover natural groupings in the
 - Visualising customer segments in 2D feature space
 - Interpreting cluster characteristics (regular vs. non-regular spenders)
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -31,7 +31,7 @@ This project applies **K-Means clustering** to discover natural groupings in the
 | scikit-learn | KMeans clustering |
 | Matplotlib / Seaborn | Cluster visualisation |
 
-## 📈 Results
+## Results
 
 Customers were successfully segmented into distinct groups. Key segments identified:
 
@@ -40,7 +40,7 @@ Customers were successfully segmented into distinct groups. Key segments identif
 - **Low income, high spending** (loyalty-focused customers)
 - **Average income/spending** (core majority)
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
 git clone https://github.com/MbongeniThwala-projects/customer-segmentation-kmeans.git
