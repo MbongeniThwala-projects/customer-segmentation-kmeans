@@ -51,7 +51,7 @@ pip install scikit-learn pandas numpy matplotlib seaborn
 jupyter notebook Customer_Segmentation_using_K_Means_Clustering.ipynb
 ```
 
-## 💡 Key Learnings
+## Key Learnings
 
 - Unsupervised learning reveals hidden structure without needing labels
 - The Elbow Method is a simple but effective way to determine optimal cluster count
